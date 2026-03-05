@@ -1,1 +1,1 @@
-Day1: Introduction to git and git
+Day1: Introduction to git and git"Successfully completed" 
