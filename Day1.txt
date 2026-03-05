@@ -1,1 +1,2 @@
 Day1: Introduction to git and git"Successfully completed" 
+venue:cms lab2
